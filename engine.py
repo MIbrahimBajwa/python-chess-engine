@@ -244,5 +244,5 @@ if __name__ == "__main__":
 
     assert overall_evaluation(game_test) == 0
     game1 = game.GameState()
-    print(num_positions(game1,4))
+    assert num_positions(game1,4) == 197281
     print("All tests passed!")
