@@ -2,7 +2,9 @@
 
 A chess engine and playable chess game written from scratch in Python. It generates every legal move, searches ahead with minimax and alpha-beta pruning, and plays against you in a pygame window (on the visual_game file).
 
-<!-- Add a gif here on gameplay-->
+
+## Peak: (depth 3 bot)
+![Gameplay](gameplay.gif)
 
 ## Features
 
@@ -56,9 +58,9 @@ Time per move at depth 5, approximate averages from games on my laptop:
 | + one legal-move generation per position, no re-validation of moves during search, a lightweight `copy()` instead of `deepcopy`, faster attack detection | ~60 s |
 | + captures-first move ordering | **~15 s** |
 
-That's roughly a **20× speedup**, with the engine choosing the same moves. Profiling with cProfile showed that legality checking was far more demanding than move generation: in_check function accounted for about 62% of the legal_moves function's time, and nearly half of that was find_king scanning the board on every check. Copying positions was a very minor cost.
+That's roughly a **20× speedup**, with the engine choosing the same moves. Profiling with cProfile showed that legality checking was far more demanding than move generation: in_check function accounted for about 62% of the legal_moves function's time, and nearly half of that was find_king scanning the board on every check. Compared to these, copying positions using the copy method in the GameState class was a very minor cost.
 
-In engine-vs-engine games, depth 3 beat depth 2. 
+In engine-vs-engine games, depth 3 beat depth 2. Some other games resulted in move repetition (lack of 3 move rule causes this)
 
 ## Known limitations
 
