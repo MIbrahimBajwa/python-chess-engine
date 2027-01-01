@@ -254,7 +254,7 @@ while running:
 
 
 
-        if match.turn == "B":
+        if match.turn == "B" and running:
             start = time.perf_counter()
             _, move = engine.minimax(match,depth)
 
