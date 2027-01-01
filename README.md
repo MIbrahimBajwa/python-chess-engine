@@ -3,7 +3,7 @@
 A chess engine and playable chess game written from scratch in Python. It generates every legal move, searches ahead with minimax and alpha-beta pruning, and plays against you in a pygame window (on the visual_game file).
 
 
-## Peak: (depth 3 bot)
+## Sneak Peak: (depth 3 bot)
 ![Gameplay](gameplay.gif)
 
 ## Features
